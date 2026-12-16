@@ -31,7 +31,7 @@ form.addEventListener('submit', function (e) {
   } else {
     errName.style.display = 'none';
   }
-
+// Доработка валидации формы заявки (ветка new-feature)
   // Проверка телефона или e-mail
   const phoneRe = /^[+\d][\d\s\-()]{6,}$/;
   const emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
